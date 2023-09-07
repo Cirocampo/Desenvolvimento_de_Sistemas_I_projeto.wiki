@@ -46,4 +46,5 @@ Estes casos de uso descrevem como o VocaVerse pode ser aplicado por diferentes u
 
 # Diagrama
 
-![Usuário](https://github.com/Cirocampo/Desenvolvimento_de_Sistemas_I_projeto/assets/141073121/47b843a4-0a55-4ce5-a5d8-5d4f70ed6189)
+
+![Usuário](https://github.com/Cirocampo/Desenvolvimento_de_Sistemas_I_projeto/assets/141073121/515f25da-50df-4436-aa5c-98d590e15a4e)
