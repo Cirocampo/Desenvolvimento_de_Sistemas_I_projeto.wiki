@@ -45,4 +45,5 @@ Descrição: Os usuários podem entrar em contato com a equipe de suporte técni
 Estes casos de uso descrevem como o VocaVerse pode ser aplicado por diferentes usuários e organizações para facilitar o aprendizado de idiomas e aprimorar a comunicação intercultural.
 
 # Diagrama
-[Usuário.pdf](https://github.com/Cirocampo/Desenvolvimento_de_Sistemas_I_projeto/files/12549615/Usuario.pdf)
+
+![Usuário](https://github.com/Cirocampo/Desenvolvimento_de_Sistemas_I_projeto/assets/141073121/47b843a4-0a55-4ce5-a5d8-5d4f70ed6189)
