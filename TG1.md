@@ -45,3 +45,4 @@ Descrição: Os usuários podem entrar em contato com a equipe de suporte técni
 Estes casos de uso descrevem como o VocaVerse pode ser aplicado por diferentes usuários e organizações para facilitar o aprendizado de idiomas e aprimorar a comunicação intercultural.
 
 # Diagrama
+![diagrama](file:///C:/Users/ciroc/Downloads/Usu%C3%A1rio.pdf)
