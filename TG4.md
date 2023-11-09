@@ -1,1 +1,2 @@
-![diferente](https://github.com/Cirocampo/Desenvolvimento_de_Sistemas_I_projeto/assets/141073121/d465ccfa-15f6-49db-9f8e-21574c3825b2)
+
+![Diagrama sequencia inicial](https://github.com/Cirocampo/Desenvolvimento_de_Sistemas_I_projeto/assets/141073121/ea4b5b53-0b23-4065-b344-3bcf74a90c54)
